@@ -156,7 +156,7 @@ resource "aws_lb_target_group" "juice_shop" {
 resource "aws_lb_listener" "http" {
   load_balancer_arn = aws_lb.juice_shop.arn
   port              = 80
-  protocol          = "HTTP"
+  protocol          = "HTTPS"
 
   default_action {
     type             = "forward"
